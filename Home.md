@@ -107,14 +107,15 @@ This document will help you get started on how to use SMART on FHIR API to creat
 </html>
 ````
 1. Once we have this done and hosted our APP, we will now register our APP with CERNER. Go to the link http://www.cerner.com/FHIR_Application_Authorization_Request/ and fill up following details
-* Application Name: Any name for your APP you want to give
-* Redirect URL: Just put your base app url. Like https://app_url/
-* Email Address: Your email address to get the details for client id
-* Logo URL:
-* SMART Launch URL: URL to the launch.html file . Like https://app_url/launch.html
-* Scope Required: Select User-Specific Scope
-* Select online_access, launch, openid, profile and Patient.read
-* FHIR version: Select DSTU Final
+  * Application Name: Any name for your APP you want to give
+  * Redirect URL: Just put your base app url. Like https://app_url/
+  * Email Address: Your email address to get the details for client id
+  * Logo URL:
+  * SMART Launch URL: URL to the launch.html file . Like https://app_url/launch.html
+  * Scope Required: Select User-Specific Scope
+  * Select online_access, launch, openid, profile and Patient.read
+  * FHIR version: Select DSTU Final
+
 and click Submit. This is send the request to FHIR people on CERNER side for them to create client id for the app
 
 
