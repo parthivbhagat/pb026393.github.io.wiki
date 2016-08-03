@@ -118,5 +118,30 @@ This document will help you get started on how to use SMART on FHIR API to creat
 
 and click Submit. This is send the request to FHIR people on CERNER side for them to create client id for the app
 
-* 
+* Once they create a client id you will receive email like below with client id in it
+
+> Hi XYZ,
+
+> Your OAuth 2 client id is CLIENT_ID.
+
+> Right now I’ve set you up for the scopes: online_access launch openid profile patient/Patient.read. 
+
+> When you call in to get the OAuth 2 authorization code, you’ll need to make sure you set the aud param to the url of our FHIR server. You’ll also request the “launch" scope (along with the other scopes you need) and pass a launch parameter in set to the launch parameter that’s passed to your application during the SMART launch.
+
+> Here’s an example of the URL that our SMART server would use to launch your application:
+
+> https://APP_URL/launch.html?iss=ABC&launch=XYZ
+
+> This is a launch context for a particular patient in our sandbox FHIR server (id 1316024). If you have a different patient id in mind, let us know and we can generate a new launch URL for you.
+
+> Our authorization server requires an authenticated user so when you’re going through the OAuth 2 workflow, our authorization server will redirect to a login page. For now, use user ARGONAUT / sprinttest when prompted to log in. We can setup a different user as needed as your testing progresses.
+
+> Let us know if you have any questions or issues.
+
+* Now go back to your launch.html file and put the CLIENT_ID you received from the email in the following line.
+
+````"client_id": "CLIENT_ID",````
+* Now commit your changes and hit the link mentioned in the email https://APP_URL/launch.html?iss=ABC&launch=XYZ. You should see your index.html page with Patient demographics in it
+
+
 
