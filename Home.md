@@ -14,7 +14,7 @@ This document will help you get started on how to use SMART on FHIR API to creat
     <script src="./lib/fhir-client.js"></script>
     <script>
       FHIR.oauth2.authorize({
-        "client_id": "df7c5a17-52dd-4c88-8a32-cdfb557ba758",
+        "client_id": "CLIENT_ID",
         "scope":  "patient/Patient.read launch"
       });
     </script>
