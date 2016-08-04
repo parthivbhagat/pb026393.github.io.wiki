@@ -132,10 +132,6 @@ and click Submit. This is send the request to FHIR people on CERNER side for the
 
 > https://APP_URL/launch.html?iss=ABC&launch=XYZ
 
-> This is a launch context for a particular patient in our sandbox FHIR server (id 1316024). If you have a different patient id in mind, let us know and we can generate a new launch URL for you.
-
-> Let us know if you have any questions or issues.
-
 * Now go back to your launch.html file and put the CLIENT_ID you received from the email in the following line.
 
 ````"client_id": "CLIENT_ID",````
