@@ -134,8 +134,6 @@ and click Submit. This is send the request to FHIR people on CERNER side for the
 
 > This is a launch context for a particular patient in our sandbox FHIR server (id 1316024). If you have a different patient id in mind, let us know and we can generate a new launch URL for you.
 
-> Our authorization server requires an authenticated user so when you’re going through the OAuth 2 workflow, our authorization server will redirect to a login page. For now, use user ARGONAUT / sprinttest when prompted to log in. We can setup a different user as needed as your testing progresses.
-
 > Let us know if you have any questions or issues.
 
 * Now go back to your launch.html file and put the CLIENT_ID you received from the email in the following line.
